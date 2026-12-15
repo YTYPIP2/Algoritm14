@@ -37,7 +37,8 @@
 
 ## Скриншот вывода 
 
-![Скриншот запуска работы №14](output.jpg)
+<img width="428" height="243" alt="14 GHJ" src="https://github.com/user-attachments/assets/1287fd6e-add8-4308-9a68-a33c13862430" />
+
 
 ## Вывод
 
